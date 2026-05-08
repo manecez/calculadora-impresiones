@@ -14,8 +14,7 @@
     "moduleDetection": "force",
     "noEmit": true,
     "jsx": "react-jsx",
-	"jsx": "react-jsx",
-	"strict": false,
+    "strict": false,
 
     /* Linting */
     "noUnusedLocals": false,
